@@ -1,0 +1,42 @@
+{
+ "network": "runs/vanilla/seed_0/model_9.pt",
+ "records": "results/eval_long/vanilla_s0_it9_long.npz",
+ "split": 200,
+ "n_tried_after_split": 499,
+ "ratio_quartiles": [
+  1.0291166373690244,
+  1.0589340406833923,
+  1.1275525416442105
+ ],
+ "share_ratio_ge_1": 1.0,
+ "example": {
+  "k": 4382,
+  "pos": 83745,
+  "profile": [
+   10,
+   10,
+   9,
+   9,
+   9,
+   5,
+   4,
+   1,
+   0
+  ],
+  "n_legal": 57,
+  "w": 2,
+  "w_rc": [
+   0,
+   2
+  ],
+  "p": 0.013552244752645493,
+  "q": 0.5824534296989441,
+  "lower_bound": 461.78513600754553,
+  "T_w": 489,
+  "ratio": 1.0589340406833923,
+  "top_prior": 40,
+  "top_prior_p": 0.4959000051021576,
+  "top_at_split": 47,
+  "score_at_split": 0.38331536659581733
+ }
+}

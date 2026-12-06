@@ -1,0 +1,2 @@
+$ scripts/check_oracle.sh   (2026-12-05)
+9x10: positions 92377, Grundy mismatches 0, best-move mismatches 0

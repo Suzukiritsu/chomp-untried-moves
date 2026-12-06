@@ -1,0 +1,15 @@
+third_party/
+logs/
+*.log
+.venv/
+__pycache__/
+.DS_Store
+data/*.npz
+work/
+runs/*/seed_*/selfplay_*.npz
+!runs/*/seed_*/selfplay_9.npz
+runs/*/seed_*/model_[0-8].pt
+runs/*/seed_*/optimizer_*.pt
+runs/*/seed_*/state_*.pt
+results/sample/
+build/

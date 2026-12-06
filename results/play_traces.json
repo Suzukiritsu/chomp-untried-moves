@@ -1,0 +1,641 @@
+{
+ "definition": "The paper's trace games (arXiv:2607.08984, Table 1; play.py of the release, mode \"ava\"), played by our final networks.",
+ "arms": {
+  "a0gb": {
+   "pooled": {
+    "games": 300,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 3892,
+    "match": 1949,
+    "match_rate": 0.5007708119218911,
+    "chain_mean": 5.963333333333333,
+    "chain_sd": 1.27832021188064,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.5425946547884187
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 972,
+     "match": 536,
+     "match_rate": 0.551440329218107,
+     "chain_mean": 5.31,
+     "chain_sd": 0.9067090007941975,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.03,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.4340370826344036,
+      "best_value_losing_move": 0.5585397100182015
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1376,
+     "match": 617,
+     "match_rate": 0.4484011627906977,
+     "chain_mean": 5.91,
+     "chain_sd": 1.4148919364810841,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.03,
+      "winning_valued_below_losing": 0.0,
+      "best_value_winning_move": 0.5234257973937144,
+      "best_value_losing_move": 0.5116601631812843
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1544,
+     "match": 796,
+     "match_rate": 0.5155440414507773,
+     "chain_mean": 6.67,
+     "chain_sd": 1.082971967701973,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.05,
+      "winning_valued_below_losing": 0.8,
+      "best_value_winning_move": 0.3878443522150056,
+      "best_value_losing_move": 0.5208486400763946
+     }
+    }
+   }
+  },
+  "azal": {
+   "pooled": {
+    "games": 300,
+    "perfect": 276,
+    "perfect_share": 0.92,
+    "labeled": 5309,
+    "match": 5275,
+    "match_rate": 0.9935957807496704,
+    "chain_mean": 16.95,
+    "chain_sd": 2.4523894565959017,
+    "first_fail_mean": 16.666666666666668,
+    "first_fail_sd": 3.6673253690283385,
+    "match_after_first_ply": 0.9932122180075863
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 86,
+     "perfect_share": 0.86,
+     "labeled": 1878,
+     "match": 1863,
+     "match_rate": 0.9920127795527156,
+     "chain_mean": 17.48,
+     "chain_sd": 2.7833560151498236,
+     "first_fail_mean": 17.285714285714285,
+     "first_fail_sd": 4.410277706737916,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 1.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 0.03,
+      "best_value_winning_move": 0.5448661570372371,
+      "best_value_losing_move": 0.3631982101576713
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 94,
+     "perfect_share": 0.94,
+     "labeled": 1610,
+     "match": 1595,
+     "match_rate": 0.9906832298136646,
+     "chain_mean": 15.52,
+     "chain_sd": 1.731934167223443,
+     "first_fail_mean": 14.333333333333334,
+     "first_fail_sd": 1.505545305418162,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 1.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 0.02,
+      "best_value_winning_move": 0.5463477054267613,
+      "best_value_losing_move": 0.3453498824726644
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 96,
+     "perfect_share": 0.96,
+     "labeled": 1821,
+     "match": 1817,
+     "match_rate": 0.9978034047226798,
+     "chain_mean": 17.85,
+     "chain_sd": 2.06155281280883,
+     "first_fail_mean": 18.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 1.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 0.0,
+      "best_value_winning_move": 0.5338012520163644,
+      "best_value_losing_move": 0.37414046340703894
+     }
+    }
+   }
+  },
+  "c4": {
+   "pooled": {
+    "games": 300,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 4011,
+    "match": 2356,
+    "match_rate": 0.5873846920967339,
+    "chain_mean": 7.58,
+    "chain_sd": 1.3125073658019148,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.6348693074642954
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 4.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1085,
+     "match": 803,
+     "match_rate": 0.7400921658986175,
+     "chain_mean": 7.21,
+     "chain_sd": 0.7425726505966547,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.12,
+      "winning_valued_below_losing": 0.9166666666666666,
+      "best_value_winning_move": 0.474385401078995,
+      "best_value_losing_move": 0.5273591866828751
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 4.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1455,
+     "match": 661,
+     "match_rate": 0.4542955326460481,
+     "chain_mean": 6.61,
+     "chain_sd": 1.2135181344447483,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.11,
+      "winning_valued_below_losing": 0.8181818181818182,
+      "best_value_winning_move": 0.5054893228838985,
+      "best_value_losing_move": 0.5431910031103743
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 4.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1471,
+     "match": 892,
+     "match_rate": 0.6063902107409925,
+     "chain_mean": 8.92,
+     "chain_sd": 0.5257029925382166,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.13,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.49963259697016593,
+      "best_value_losing_move": 0.5359847878548913
+     }
+    }
+   }
+  },
+  "draw": {
+   "pooled": {
+    "games": 300,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 4085,
+    "match": 2564,
+    "match_rate": 0.6276621787025704,
+    "chain_mean": 8.256666666666666,
+    "chain_sd": 1.340439535893673,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.6774108322324967
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "draw",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1415,
+     "match": 820,
+     "match_rate": 0.5795053003533569,
+     "chain_mean": 8.17,
+     "chain_sd": 1.295329605883687,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5271136252562116,
+      "best_value_losing_move": 0.6003538826990074
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "draw",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1434,
+     "match": 932,
+     "match_rate": 0.6499302649930265,
+     "chain_mean": 9.24,
+     "chain_sd": 0.9440938148897763,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5173840010538328,
+      "best_value_losing_move": 0.598720065883469
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "draw",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1236,
+     "match": 812,
+     "match_rate": 0.656957928802589,
+     "chain_mean": 7.36,
+     "chain_sd": 1.030053445705659,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5312473769752929,
+      "best_value_losing_move": 0.5923167692923843
+     }
+    }
+   }
+  },
+  "parentq": {
+   "pooled": {
+    "games": 300,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 4149,
+    "match": 3036,
+    "match_rate": 0.7317425885755604,
+    "chain_mean": 9.74,
+    "chain_sd": 1.1328479516710754,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.7887763055339049
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "parent",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1395,
+     "match": 1078,
+     "match_rate": 0.7727598566308244,
+     "chain_mean": 10.77,
+     "chain_sd": 0.8510836823388369,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 0.99,
+      "best_value_winning_move": 0.5118904588466933,
+      "best_value_losing_move": 0.5463468285024053
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "parent",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1533,
+     "match": 984,
+     "match_rate": 0.6418786692759295,
+     "chain_mean": 9.02,
+     "chain_sd": 0.5856878887515969,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5019403510516035,
+      "best_value_losing_move": 0.546637880627162
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "parent",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1221,
+     "match": 974,
+     "match_rate": 0.7977067977067978,
+     "chain_mean": 9.43,
+     "chain_sd": 1.0565333057990298,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5267896935180761,
+      "best_value_losing_move": 0.5804134399901651
+     }
+    }
+   }
+  },
+  "parentq800": {
+   "pooled": {
+    "games": 100,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 1710,
+    "match": 1288,
+    "match_rate": 0.7532163742690059,
+    "chain_mean": 12.4,
+    "chain_sd": 1.5891043154093205,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.8
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 800,
+     "C": 2.0,
+     "first_play": "parent",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1710,
+     "match": 1288,
+     "match_rate": 0.7532163742690059,
+     "chain_mean": 12.4,
+     "chain_sd": 1.5891043154093205,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.45327864123028355,
+      "best_value_losing_move": 0.539031481574179
+     }
+    }
+   }
+  },
+  "vanilla": {
+   "pooled": {
+    "games": 300,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 4779,
+    "match": 2529,
+    "match_rate": 0.5291902071563088,
+    "chain_mean": 7.696666666666666,
+    "chain_sd": 1.0270532362325437,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.5646349631614199
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1572,
+     "match": 737,
+     "match_rate": 0.4688295165394402,
+     "chain_mean": 7.24,
+     "chain_sd": 1.1730991501836563,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.03,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5039925714988938,
+      "best_value_losing_move": 0.557552752472681
+     }
+    },
+    "1": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1632,
+     "match": 965,
+     "match_rate": 0.5912990196078431,
+     "chain_mean": 8.42,
+     "chain_sd": 0.6060303022726894,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.03,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.503648181332715,
+      "best_value_losing_move": 0.5650343294851221
+     }
+    },
+    "2": {
+     "iteration": 9,
+     "searches": 200,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1575,
+     "match": 827,
+     "match_rate": 0.525079365079365,
+     "chain_mean": 7.43,
+     "chain_sd": 0.7946157193349132,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 0.03,
+      "winning_valued_below_losing": 0.3333333333333333,
+      "best_value_winning_move": 0.5190421215530174,
+      "best_value_losing_move": 0.5607457980324271
+     }
+    }
+   }
+  },
+  "vanilla800": {
+   "pooled": {
+    "games": 100,
+    "perfect": 0,
+    "perfect_share": 0.0,
+    "labeled": 1519,
+    "match": 894,
+    "match_rate": 0.5885450954575379,
+    "chain_mean": 8.29,
+    "chain_sd": 1.3126809639555657,
+    "first_fail_mean": 0.0,
+    "first_fail_sd": 0.0,
+    "match_after_first_ply": 0.6300211416490487
+   },
+   "per_seed": {
+    "0": {
+     "iteration": 9,
+     "searches": 800,
+     "C": 2.0,
+     "first_play": "loss",
+     "games": 100,
+     "perfect": 0,
+     "perfect_share": 0.0,
+     "labeled": 1519,
+     "match": 894,
+     "match_rate": 0.5885450954575379,
+     "chain_mean": 8.29,
+     "chain_sd": 1.3126809639555657,
+     "first_fail_mean": 0.0,
+     "first_fail_sd": 0.0,
+     "opening": {
+      "games": 100,
+      "winning_moves_at_start": 2,
+      "played_move_wins": 0.0,
+      "winning_move_tried": 1.0,
+      "winning_valued_below_losing": 1.0,
+      "best_value_winning_move": 0.5090544599505392,
+      "best_value_losing_move": 0.5374621721015708
+     }
+    }
+   }
+  }
+ }
+}

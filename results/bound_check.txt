@@ -1,0 +1,3 @@
+$ python analysis/bound_check.py 0 6000   (2026-12-05)
+trials 6000: min slack (a) 0.000377, min slack (b) 0.0002 (both must be >= 0)
+equal-value trials, (q/(Cp))^2 >= 10/p, w not the top prior: T / (q/(Cp))^2 in [1.052, 1.184], median 1.114, n = 91
