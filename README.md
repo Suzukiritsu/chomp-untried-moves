@@ -268,8 +268,8 @@ picked so far and *Q*(*a*) ∈ [0, 1] its mean value, with *Q*(*a*) = 0 (a loss)
 is `get_ucb` in the authors' `mcts.py` (lines 34–39); *C* = 2 is set in their `config.py` (line 14), and the paper's
 Table 5 does not list it. Fix a child *w* with prior *p*, and let *T* be the simulation at which it is first picked.
 
-I proved the following four statements. Orseau and Munos (2024) use the same square-root effect for lower bounds on
-UCT-style search.
+I proved the following four statements. Short proofs of results 2–4 are in [PROOFS.md](PROOFS.md). Orseau and Munos
+(2024) use the same square-root effect for lower bounds on UCT-style search.
 
 1. When a move is first tried. If a child picked before *w* has value at least *q* > 0 at simulation *T*, then
    *T* ≥ (*q*/(*C p*))². If every other child, once picked, keeps value at most *q̄* > 0, then
